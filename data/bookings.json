@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:24:56+07:00",
+  "generated_at": "2026-12-25T16:50:35+07:00",
   "bookings": [
     {
       "court": 1,
@@ -8675,25 +8675,11 @@
       "booker_name": "คิว"
     },
     {
-      "court": 1,
-      "date": "2026-12-25",
-      "start_time": "18:00",
-      "end_time": "20:00",
-      "booker_name": "นกแก้ว"
-    },
-    {
       "court": 4,
       "date": "2026-12-25",
       "start_time": "18:00",
       "end_time": "19:00",
       "booker_name": "วิว ก"
-    },
-    {
-      "court": 1,
-      "date": "2026-12-26",
-      "start_time": "15:00",
-      "end_time": "17:00",
-      "booker_name": "นกแก้ว"
     },
     {
       "court": 2,
@@ -8802,20 +8788,6 @@
     },
     {
       "court": 1,
-      "date": "2027-01-08",
-      "start_time": "18:00",
-      "end_time": "20:00",
-      "booker_name": "นกแก้ว"
-    },
-    {
-      "court": 1,
-      "date": "2027-01-09",
-      "start_time": "15:00",
-      "end_time": "17:00",
-      "booker_name": "นกแก้ว"
-    },
-    {
-      "court": 1,
       "date": "2027-01-09",
       "start_time": "18:00",
       "end_time": "20:00",
@@ -8841,20 +8813,6 @@
       "start_time": "18:00",
       "end_time": "20:00",
       "booker_name": "ิจินดา"
-    },
-    {
-      "court": 1,
-      "date": "2027-01-15",
-      "start_time": "18:00",
-      "end_time": "20:00",
-      "booker_name": "นกแก้ว"
-    },
-    {
-      "court": 1,
-      "date": "2027-01-16",
-      "start_time": "15:00",
-      "end_time": "17:00",
-      "booker_name": "นกแก้ว"
     },
     {
       "court": 1,
@@ -8890,13 +8848,6 @@
       "start_time": "18:00",
       "end_time": "20:00",
       "booker_name": "ิจินดา"
-    },
-    {
-      "court": 1,
-      "date": "2027-01-22",
-      "start_time": "18:00",
-      "end_time": "20:00",
-      "booker_name": "นกแก้ว"
     },
     {
       "court": 1,
@@ -8953,6 +8904,55 @@
       "start_time": "19:00",
       "end_time": "21:00",
       "booker_name": "พีช"
+    },
+    {
+      "court": 1,
+      "date": "2027-02-05",
+      "start_time": "18:00",
+      "end_time": "20:00",
+      "booker_name": "นกแก้ว"
+    },
+    {
+      "court": 1,
+      "date": "2027-02-06",
+      "start_time": "15:00",
+      "end_time": "17:00",
+      "booker_name": "นกแก้ว"
+    },
+    {
+      "court": 1,
+      "date": "2027-02-12",
+      "start_time": "18:00",
+      "end_time": "20:00",
+      "booker_name": "นกแก้ว"
+    },
+    {
+      "court": 1,
+      "date": "2027-02-13",
+      "start_time": "15:00",
+      "end_time": "17:00",
+      "booker_name": "นกแก้ว"
+    },
+    {
+      "court": 1,
+      "date": "2027-02-19",
+      "start_time": "18:00",
+      "end_time": "20:00",
+      "booker_name": "นกแก้ว"
+    },
+    {
+      "court": 1,
+      "date": "2027-02-20",
+      "start_time": "15:00",
+      "end_time": "17:00",
+      "booker_name": "นกแก้ว"
+    },
+    {
+      "court": 1,
+      "date": "2027-02-26",
+      "start_time": "18:00",
+      "end_time": "20:00",
+      "booker_name": "นกแก้ว"
     }
   ],
   "common_room": [
